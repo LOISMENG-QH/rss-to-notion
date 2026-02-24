@@ -1,0 +1,28 @@
+# RSS订阅到Notion - 依赖说明
+
+## 需要安装的Python包
+
+```bash
+pip install feedparser requests
+```
+
+## 包说明
+
+- **feedparser**: 解析RSS/Atom订阅源
+- **requests**: 调用Notion API
+
+## 安装命令
+
+在脚本目录下运行:
+
+```bash
+pip3 install feedparser requests
+```
+
+或者如果使用虚拟环境:
+
+```bash
+python3 -m venv venv
+source venv/bin/activate  # Windows: venv\Scripts\activate
+pip install feedparser requests
+```

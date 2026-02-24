@@ -1,0 +1,12 @@
+# 敏感文件不上传
+.env
+seen_urls.json
+rss_cron.log
+get-pip.py
+*.pyc
+__pycache__/
+.DS_Store
+
+# 临时文件
+*.log
+*.tmp
